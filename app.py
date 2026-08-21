@@ -13,3 +13,7 @@ if res:
         st.write(number1+number2)
     elif operation == "Subtraction":
         st.write(number1-number2)
+    elif operation == "Multiplication":
+        st.write(number1*number2)
+    elif operation == "Division":
+        st.write(number1/number2)
